@@ -79,7 +79,7 @@
 <symbol id="i-up" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" d="M12 20V5M5.500 11.500 12 5l6.500 6.500"/></symbol>
 <symbol id="i-tl" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" d="M18 20v-6a4 4 0 0 0-4-4H5M10 5l-5 5 5 5"/></symbol>
 <symbol id="i-tr" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" d="M6 20v-6a4 4 0 0 1 4-4h9M14 5l5 5-5 5"/></symbol>
-<symbol id="i-flag" viewBox="0 0 24 24"><path fill="currentColor" stroke="none" fill-rule="evenodd" d="M5 2.5h0.2999999999999998a1 1 0 0 1 1 1v17.5a1 1 0 0 1 -1 1h-0.2999999999999998a1 1 0 0 1 -1 -1v-17.5a1 1 0 0 1 1 -1z"/><path fill="currentColor" stroke="none" opacity="0.7" fill-rule="evenodd" d="M7.300 4h13l-3.300 4.800 3.300 4.800h-13z"/></symbol>
+<symbol id="i-target" viewBox="0 0 24 24"><circle cx="12" cy="12" r="7.5" fill="none" stroke="currentColor" stroke-width="2.4"/><circle cx="12" cy="12" r="2.6" fill="currentColor" stroke="none"/><path d="M12 1.5v5M12 17.500v5M1.500 12h5M17.500 12h5" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></symbol><symbol id="i-flag" viewBox="0 0 24 24"><path fill="currentColor" stroke="none" fill-rule="evenodd" d="M5 2.5h0.2999999999999998a1 1 0 0 1 1 1v17.5a1 1 0 0 1 -1 1h-0.2999999999999998a1 1 0 0 1 -1 -1v-17.5a1 1 0 0 1 1 -1z"/><path fill="currentColor" stroke="none" opacity="0.7" fill-rule="evenodd" d="M7.300 4h13l-3.300 4.800 3.300 4.800h-13z"/></symbol>
 <symbol id="i-tool" viewBox="0 0 24 24"><path fill="currentColor" stroke="none" fill-rule="evenodd" d="M21 6.400a5.300 5.300 0 0 1-7 6.200L7.800 19.900a2.600 2.600 0 0 1-3.700-3.700L11.400 10A5.300 5.300 0 0 1 17.600 3L14.700 5.900l.6 2.800 2.800.6z"/></symbol>
 <symbol id="i-paste" viewBox="0 0 24 24"><path fill="currentColor" stroke="none" opacity="0.6" fill-rule="evenodd" d="M9 4.500H6.500A2 2 0 0 0 4.500 6.500v13a2 2 0 0 0 2 2h11a2 2 0 0 0 2-2v-13a2 2 0 0 0-2-2H15V7H9z"/><path fill="currentColor" stroke="none" fill-rule="evenodd" d="M9.8 2h4.4a1.3 1.3 0 0 1 1.3 1.3v1.9a1.3 1.3 0 0 1 -1.3 1.3h-4.4a1.3 1.3 0 0 1 -1.3 -1.3v-1.9a1.3 1.3 0 0 1 1.3 -1.3z"/></symbol>
 <symbol id="i-lamp" viewBox="0 0 24 24"><path fill="currentColor" stroke="none" fill-rule="evenodd" d="M4 3.500h16v2.200H4zM5.700 6.500h12.600a6.300 6.300 0 0 1-12.600 0z"/><path fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round" opacity="0.65" d="M12 15.500V20.500M7 14.500 4.700 19.500M17 14.500l2.300 5"/></symbol>
@@ -103,18 +103,19 @@
 
 <main id="menu" hidden>
   <div class="side"><img class="logo" src="img/logo.webp" width="900" height="348" alt="Gilza City">
+    <button class="me" data-page="hero" id="lv"><img id="me-i" alt=""><span><b id="me-n"></b><small id="lv-n"></small><i></i></span></button>
     <div class="lnk"><button data-soc="tg" class="tg"><svg><use href="#i-share"/></svg>Telegram</button><button data-soc="tt" class="tt"><svg><use href="#i-note"/></svg>TikTok</button></div>
     <button class="mode pri play" data-go="free"><i class="ic"><svg><use href="#i-play"/></svg></i><span><b>Играть</b><small>Город открыт, работа ждёт на карте</small></span></button>
   </div>
-  <nav><span class="cash lv" id="lv"><b id="lv-n"></b><i></i></span><span class="cash"><svg><use href="#i-cash"/></svg><b id="cash">0 ₽</b></span><button class="cash rcc" data-page="season" aria-label="R-коины"><i class="rc"></i><b id="rcb">0</b></button><span class="cash clk" id="clk"><svg><use href="#i-sun"/></svg><b></b></span><button class="rb" data-page="settings" aria-label="Настройки"><svg><use href="#i-set"/></svg></button><button class="rb" data-exit hidden aria-label="Выход"><svg><use href="#i-exit"/></svg></button></nav>
+  <nav><span class="cash"><svg><use href="#i-cash"/></svg><b id="cash">0 ₽</b></span><button class="cash rcc" data-page="season" aria-label="R-коины"><i class="rc"></i><b id="rcb">0</b></button><span class="cash clk" id="clk"><svg><use href="#i-sun"/></svg><b></b></span><button class="rb" data-page="settings" aria-label="Настройки"><svg><use href="#i-set"/></svg></button><button class="rb" data-exit hidden aria-label="Выход"><svg><use href="#i-exit"/></svg></button></nav>
   <div class="low"><p id="mcar" hidden><b id="mname"></b><small id="mnote"></small></p>
-  <div class="dock"><button class="dk" data-page="garage"><img src="img/ui/garage.webp" alt="" draggable="false"><svg><use href="#i-car"/></svg><span>Гараж</span></button><button class="dk" data-page="hero"><img src="img/ui/hero.webp" alt="" draggable="false"><svg><use href="#i-man"/></svg><span>Герой</span></button><button class="dk" data-page="net"><img src="img/ui/net.webp" alt="" draggable="false"><svg><use href="#i-net"/></svg><span>Онлайн</span></button><button class="dk sea" data-page="season"><img src="img/ui/season.webp" alt="" draggable="false"><svg><use href="#i-cup"/></svg><span>Сезон</span></button></div></div>
+  <div class="dock"><button class="dk" data-page="garage"><img src="img/ui/garage.webp" alt="" draggable="false"><svg><use href="#i-car"/></svg><span>Гараж</span></button><button class="dk" data-page="hero"><img src="img/ui/hero.webp" alt="" draggable="false"><svg><use href="#i-wear"/></svg><span>Скины</span></button><button class="dk" data-page="events"><img src="img/ui/race.webp" alt="" draggable="false"><svg><use href="#i-race"/></svg><span>События</span></button><button class="dk" data-page="net"><img src="img/ui/net.webp" alt="" draggable="false"><svg><use href="#i-net"/></svg><span>Онлайн</span></button><button class="dk sea" data-page="season"><img src="img/ui/season.webp" alt="" draggable="false"><svg><use href="#i-cup"/></svg><span>Сезон</span></button></div></div>
 </main>
 
 <section id="garage" hidden>
   <div class="gtop"><button class="bk" data-back aria-label="Назад"><svg><use href="#i-back"/></svg></button><h2>Гараж</h2><span class="cash"><svg><use href="#i-cash"/></svg><b id="cash2">0 ₽</b></span></div>
   <button class="gar l" data-bay="-1" aria-label="Предыдущая машина"><svg><use href="#i-back"/></svg></button><button class="gar r" data-bay="1" aria-label="Следующая машина"><svg style="transform:scaleX(-1)"><use href="#i-back"/></svg></button>
-  <div id="g-act"><button class="ib" id="b-cam"><svg><use href="#i-door"/></svg><span>Салон</span></button><button class="ib" id="b-fix"><svg><use href="#i-tool"/></svg><span></span></button></div>
+  <div id="g-act"><button class="ib" id="b-cam"><svg><use href="#i-door"/></svg><span>Салон</span></button><button class="ib" id="b-open"><svg><use href="#i-trunk"/></svg><span>Капот</span></button><button class="ib" id="b-fix"><svg><use href="#i-tool"/></svg><span></span></button></div>
   <div id="bays"></div>
   <aside id="gp">
     <div class="gt"><img id="clogo" alt=""><p><strong id="cname"></strong><span id="cinfo"></span></p></div>
@@ -142,9 +143,9 @@
 </section>
 
 <section id="hero" hidden>
-  <div class="gtop"><button class="bk" data-back aria-label="Назад"><svg><use href="#i-back"/></svg></button><h2>Герой</h2></div>
+  <div class="gtop"><button class="bk" data-back aria-label="Назад"><svg><use href="#i-back"/></svg></button><h2>Скины</h2><span id="h-cnt"></span></div>
   <div id="h-id"><small id="h-r"></small><b id="h-n"></b><button class="btn gold" id="h-get" hidden></button></div>
-  <aside class="kp"><div class="tabs" id="h-tabs" role="tablist"><button role="tab" data-h="look">Образы</button><button role="tab" data-h="wear">Одежда</button><button role="tab" data-h="face">Лицо</button><button role="tab" data-h="acc">Шапка</button></div><p id="h-note" hidden></p><div id="h-body" class="kb"></div><div class="two"><button class="btn" id="h-rnd">Наугад</button><button class="btn pri" data-back>Готово</button></div></aside>
+  <aside class="kp"><div class="tabs" id="h-tabs" role="tablist"><button role="tab" data-h="look">Скины</button><button role="tab" data-h="wear">Одежда</button><button role="tab" data-h="face">Лицо</button><button role="tab" data-h="acc">Шапка</button></div><p id="h-note" hidden></p><div id="h-body" class="kb"></div><div class="two"><button class="btn" id="h-rnd">Наугад</button><button class="btn pri" data-back>Готово</button></div></aside>
 </section>
 
 <section id="radio" class="full" hidden>
@@ -186,7 +187,7 @@
   <header><h2 class="fn">Пауза</h2><span class="fe" id="stat"></span><span class="cash"><svg><use href="#i-cash"/></svg><b id="cash3">0 ₽</b></span></header>
   <div class="fb hub">
     <div class="hl"><button class="btn pri xl" id="b-res"><img id="p-car" alt="" hidden><svg><use href="#i-play"/></svg><span>Продолжить</span></button><div id="p-yt" hidden></div><button class="btn" id="b-end" hidden><svg><use href="#i-taxi"/></svg>Закончить смену</button><button class="btn" id="b-menu"><svg><use href="#i-back"/></svg>В меню</button><button class="btn out" data-exit hidden><svg><use href="#i-exit"/></svg>Выйти из игры</button></div>
-    <div class="hr"><div class="tgr"><button data-page="map"><img src="img/ui/map.webp" alt="" draggable="false"><svg><use href="#i-map"/></svg><span>Карта</span></button><button data-page="events"><img src="img/ui/race.webp" alt="" draggable="false"><svg><use href="#i-race"/></svg><span>Гонки</span></button><button data-page="school"><img src="img/ui/school.webp" alt="" draggable="false"><svg><use href="#i-wheel"/></svg><span>Автошкола</span></button><button data-page="season"><img src="img/ui/season.webp" alt="" draggable="false"><svg><use href="#i-cup"/></svg><span>Сезон</span></button><button data-page="net"><img src="img/ui/net.webp" alt="" draggable="false"><svg><use href="#i-net"/></svg><span>Онлайн</span></button><button data-h="photo"><img src="img/ui/photo.webp" alt="" draggable="false"><svg><use href="#i-shot"/></svg><span>Фото</span></button><button data-h="replay"><img src="img/ui/replay.webp" alt="" draggable="false"><svg><use href="#i-play"/></svg><span>Повтор</span></button><button data-h="say"><img src="img/ui/city.webp" alt="" draggable="false"><svg><use href="#i-chat"/></svg><span>Сказать</span></button><button data-page="settings"><img src="img/ui/settings.webp" alt="" draggable="false"><svg><use href="#i-set"/></svg><span>Настройки</span></button></div></div>
+    <div class="hr"><div class="tgr"><button data-page="map"><img src="img/ui/map.webp" alt="" draggable="false"><svg><use href="#i-map"/></svg><span>Карта</span></button><button data-page="events"><img src="img/ui/race.webp" alt="" draggable="false"><svg><use href="#i-race"/></svg><span>Гонки</span></button><button data-page="season"><img src="img/ui/season.webp" alt="" draggable="false"><svg><use href="#i-cup"/></svg><span>Сезон</span></button><button data-page="net"><img src="img/ui/net.webp" alt="" draggable="false"><svg><use href="#i-net"/></svg><span>Онлайн</span></button><button data-h="photo"><img src="img/ui/photo.webp" alt="" draggable="false"><svg><use href="#i-shot"/></svg><span>Фото</span></button><button data-h="replay"><img src="img/ui/replay.webp" alt="" draggable="false"><svg><use href="#i-play"/></svg><span>Повтор</span></button><button data-h="say"><img src="img/ui/city.webp" alt="" draggable="false"><svg><use href="#i-chat"/></svg><span>Сказать</span></button><button data-page="settings"><img src="img/ui/settings.webp" alt="" draggable="false"><svg><use href="#i-set"/></svg><span>Настройки</span></button></div></div>
   </div>
 </section>
 
@@ -214,6 +215,14 @@
   <header><button class="bk" data-back aria-label="Назад"><svg><use href="#i-back"/></svg></button><h2 class="fn">Осмотр машины</h2><span class="fe">Уста Гасан</span><span class="cash"><svg><use href="#i-cash"/></svg><b id="svc-c"></b></span></header>
   <div class="fb one" id="svc-b"></div>
 </section>
+<section id="hand" hidden></section>
+<section id="tir" hidden>
+  <header><button class="bk" data-t="x" aria-label="Уйти"><svg><use href="#i-back"/></svg></button><h2 class="fn" id="tir-n"></h2></header>
+  <div class="tr-h"><p><small>Очки</small><b id="tir-s">0</b></p><p><small>Время</small><b id="tir-t">40</b></p></div>
+  <i class="tr-x"><s></s><s></s><s></s><s></s><u></u></i><i class="tr-o"></i><div id="tir-p"></div><b id="tir-c"></b>
+  <div class="tr-b"><button id="tir-z" data-t="z">Прицел</button><button class="tr-r2" data-t="r"><b id="tir-a"></b><small>Перезарядить</small></button><button id="tir-f" aria-label="Огонь"><svg><use href="#i-target"/></svg></button></div>
+  <div id="tir-e" hidden></div>
+</section>
 <section id="market" class="full" hidden>
   <header><button class="bk" data-back aria-label="Назад"><svg><use href="#i-back"/></svg></button><h2 class="fn">Авторынок</h2><span class="fe">Расим, хозяин рынка</span><span class="cash"><svg><use href="#i-cash"/></svg><b id="mkt-c"></b></span></header>
   <div class="fb one" id="mkt-b"></div>
@@ -224,7 +233,7 @@
 </section>
 
 <section id="school" class="full" hidden>
-  <header><button class="bk" data-back aria-label="Назад"><svg><use href="#i-back"/></svg></button><h2 class="fn">Автошкола</h2><span class="fe">Учишься на своей машине, на ней и сдаёшь</span></header>
+  <header><button class="bk" data-back aria-label="Назад"><svg><use href="#i-back"/></svg></button><h2 class="fn">Автошкола</h2><span class="fe">Учишься и сдаёшь на Ламборгини автошколы</span></header>
   <div class="fb one" id="sch-b"></div>
 </section>
 
@@ -234,7 +243,7 @@
 </section>
 
 <section id="events" class="full" hidden>
-  <header><button class="bk" data-back aria-label="Назад"><svg><use href="#i-back"/></svg></button><h2 class="fn">Гонки и дрифт</h2><span class="fe">Поедешь на той машине, которая сейчас у тебя</span></header>
+  <header><button class="bk" data-back aria-label="Назад"><svg><use href="#i-back"/></svg></button><h2 class="fn">События</h2><span class="fe">Поедешь на той машине, которая сейчас у тебя</span></header>
   <div class="fb one" id="ev-b"></div>
 </section>
 
@@ -268,6 +277,7 @@
   <p id="rp-w"></p>
 </section>
 
+<section id="auth" hidden role="dialog" aria-labelledby="au-t"><div class="au-c"><img src="img/logo.webp" width="900" height="348" alt="Gilza City"><h2 id="au-t">Как играем?</h2><button class="gbtn" id="au-g"><svg viewBox="0 0 48 48" aria-hidden="true"><path fill="#EA4335" d="M24 9.500c3.540 0 6.710 1.220 9.210 3.600l6.850-6.850C35.900 2.380 30.470 0 24 0 14.620 0 6.510 5.380 2.560 13.220l7.980 6.190C12.430 13.720 17.740 9.500 24 9.500z"/><path fill="#4285F4" d="M46.980 24.550c0-1.570-.15-3.090-.38-4.550H24v9.020h12.940c-.58 2.960-2.260 5.480-4.780 7.180l7.730 6c4.510-4.180 7.090-10.360 7.090-17.650z"/><path fill="#FBBC05" d="M10.530 28.590c-.48-1.450-.76-2.990-.76-4.590s.27-3.140.76-4.590l-7.980-6.190C.92 16.460 0 20.120 0 24c0 3.880.92 7.540 2.560 10.780l7.970-6.190z"/><path fill="#34A853" d="M24 48c6.480 0 11.930-2.130 15.890-5.810l-7.730-6c-2.150 1.450-4.920 2.300-8.160 2.300-6.260 0-11.570-4.220-13.470-9.910l-7.980 6.190C6.510 42.620 14.620 48 24 48z"/></svg><span>Войти через Google</span></button><button class="au-b" id="au-q"><svg><use href="#i-man"/></svg><span><b>Играть как гость</b><small>Прогресс хранится только на этом телефоне</small></span></button><p id="au-s">С Google прогресс не пропадёт при смене телефона</p></div></section>
 <div id="clq" hidden><div role="dialog" aria-labelledby="clq-t"><b id="clq-t">Какой прогресс оставить?</b><p>В облаке и на телефоне он разный. Второй останется в запасе на этом телефоне.</p><div class="two"><button class="btn cq" id="clq-c"><b>Из облака</b><span id="clq-ci"></span><small id="clq-ct"></small></button><button class="btn cq" id="clq-p"><b>С этого телефона</b><span id="clq-pi"></span><small>Сейчас в игре</small></button></div></div></div>
 <div id="ask" hidden><div role="dialog" aria-labelledby="ask-t"><b id="ask-t">Выйти из игры?</b><p>Деньги и настройки сохранятся.</p><div class="two"><button class="btn" id="ask-n">Остаться</button><button class="btn pri" id="ask-y">Выйти</button></div></div></div>
 
